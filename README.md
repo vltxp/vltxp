@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vltx009">
+  <a href="https://github.com/vltxp">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=650&lines=%24+openssl+x509+-in+valentin.pem+-text;Verifying+certificate+chain...+OK;Migrating+PKI+to+post-quantum;PhD%3A+hybrid+PQC+for+intermittently+connected+devices;ML-KEM+%E2%80%A2+ML-DSA+%E2%80%A2+SLH-DSA;Hybrid+%26+composite+certificates;Based+in+Bucharest%2C+Romania+%F0%9F%87%B7%F0%9F%87%B4" alt="typing" />
   </a>
 </p>
@@ -54,7 +54,7 @@ Certificate:
         Intermittently Connected Devices,
         X.509 & CMS, ACME / CMP / EST
       Subject Alt Names:
-        DNS:github.com/vltx009
+        DNS:github.com/vltxp
         URI:linkedin.com/in/valentin-ciprian-popescu-084657215
   Certification Path:
     ├── B.Eng. Computer Science    · MTA "Ferdinand I" · 2018 – 2022
@@ -97,14 +97,14 @@ Status: ✅ VALID — signature verified (classical AND post-quantum)
 ### 📈 Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=vltx009&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
+  <img src="https://streak-stats.demolab.com?user=vltxp&theme=tokyonight&hide_border=true&background=0D1117" alt="streak" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vltx009/vltx009/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vltx009/vltx009/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/vltx009/vltx009/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vltxp/vltxp/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vltxp/vltxp/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/vltxp/vltxp/output/github-snake.svg" />
   </picture>
 </p>
 
